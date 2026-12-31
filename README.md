@@ -4,7 +4,7 @@ I am making my self-made Orapa Space Note Paper assets available here on a non-p
 
 ## Downloads
 
-Image links on BoardGameGeek (click the version you need to jump to):
+Click the version you need to use:
 
 - [Orapa Space Note Paper A4 - English (Image)](OrapaSpace_NotePaper_A4_EN.png)
 - [Orapa Space Note Paper A4 - 简体中文 (Image)](OrapaSpace_NotePaper_A4_ZH.png)
@@ -13,7 +13,6 @@ Image links on BoardGameGeek (click the version you need to jump to):
 ## Preview
 
 ![Orapa Space Note Paper A4 - English](OrapaSpace_NotePaper_A4_EN.png)
-![Orapa Space Note Paper A4 - 简体中文](OrapaSpace_NotePaper_A4_ZH.png)
 
 ## Disclaimer
 
