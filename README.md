@@ -31,6 +31,8 @@ Click the language you need. Each row provides the same sheet as a PNG image, a 
 | Français (FR) | [PNG](files/OrapaSpace_NotePaper_A4_FR.png) | [PDF](files/OrapaSpace_NotePaper_A4_2Copies_FR.pdf) | [DOCX](files/OrapaSpace_NotePaper_A4_2Copies_FR.docx) |
 | Српски (SR) | [PNG](files/OrapaSpace_NotePaper_A4_SR.png) | [PDF](files/OrapaSpace_NotePaper_A4_2Copies_SR.pdf) | [DOCX](files/OrapaSpace_NotePaper_A4_2Copies_SR.docx) |
 
+The table above is sorted according to the "Player Region Statistics for Orapa Space on BoardGameGeek as of December 31, 2026."
+
 ## Preview
 
 ![Orapa Space Note Paper A4 - English](files/OrapaSpace_NotePaper_A4_EN.png)
