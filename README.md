@@ -8,7 +8,7 @@ Image links on BoardGameGeek (click the version you need to jump to):
 
 - [Orapa Space Note Paper A4 - English (Image)](OrapaSpace_NotePaper_A4_EN.png)
 - [Orapa Space Note Paper A4 - 简体中文 (Image)](OrapaSpace_NotePaper_A4_ZH.png)
-- [Orapa Space Note Paper A4 (2 Copies per Sheet) - 简体中文 (Word)]()
+- [Orapa Space Note Paper A4 (2 Copies per Sheet) - 简体中文 (DOCX)]()
 
 ## Preview
 
