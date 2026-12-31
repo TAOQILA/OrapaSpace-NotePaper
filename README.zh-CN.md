@@ -31,7 +31,7 @@
 | Français (FR) | [PNG](files/OrapaSpace_NotePaper_A4_FR.png) | [PDF](files/OrapaSpace_NotePaper_A4_2Copies_FR.pdf) | [DOCX](files/OrapaSpace_NotePaper_A4_2Copies_FR.docx) |
 | Српски (SR) | [PNG](files/OrapaSpace_NotePaper_A4_SR.png) | [PDF](files/OrapaSpace_NotePaper_A4_2Copies_SR.pdf) | [DOCX](files/OrapaSpace_NotePaper_A4_2Copies_SR.docx) |
 
-以上表格按“2026年12月31日Orapa Space在BoardGameGeek上的玩家地区统计”进行排序。
+以上表格按“2026年12月31日 Orapa Space 在 BoardGameGeek 上的玩家地区统计”进行排序。
 
 ## 预览
 
