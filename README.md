@@ -1,6 +1,6 @@
 # Orapa Space Note Paper A4
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[English](README.md) | [简体中文](docs/README.zh-CN.md) | [Deutsch](docs/README.de.md) | [Español](docs/README.es.md) | [日本語](docs/README.ja.md) | [한국어](docs/README.ko.md)
 
 I am making my self-made Orapa Space Note Paper assets available here on a non-profit basis for players to use.
 
