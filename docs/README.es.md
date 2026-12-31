@@ -1,6 +1,6 @@
 # Hoja de notas de Orapa Space A4
 
-[English](../README.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
+[English](../README.md) | [Deutsch](README.de.md) | [简体中文](README.zh-CN.md) | [Español](README.es.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
 Pongo aquí mis propios materiales de la hoja de notas de Orapa Space a disposición de los jugadores, con fines no lucrativos.
 

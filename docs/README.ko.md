@@ -1,6 +1,6 @@
 # Orapa Space A4 기록지
 
-[English](../README.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
+[English](../README.md) | [Deutsch](README.de.md) | [简体中文](README.zh-CN.md) | [Español](README.es.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
 직접 만든 Orapa Space 기록지 자료를 플레이어분들이 비영리로 사용하실 수 있도록 이곳에 공개합니다.
 
