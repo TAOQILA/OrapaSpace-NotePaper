@@ -1,6 +1,6 @@
 # Orapa Space Notizblatt A4
 
-[English](../README.md) | [Deutsch](README.de.md) | [简体中文](README.zh-CN.md) | [Español](README.es.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
+[English](../README.md) | [Deutsch](README.de.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
 Ich stelle meine selbst erstellten Orapa-Space-Notizblätter hier auf nicht-kommerzieller Basis Spielenden zur Verfügung.
 
