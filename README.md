@@ -2,7 +2,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-I am making my self-made Orapa Space Note Paper assets available here on a non-profit basis for players to use. The sheet is available in 18 languages, each as a print-ready PDF, an editable DOCX and a PNG preview.
+I am making my self-made Orapa Space Note Paper assets available here on a non-profit basis for players to use.
+
+The sheet is available in 18 languages, each as a print-ready PDF, an editable DOCX and a PNG preview.
 
 ## Downloads
 
