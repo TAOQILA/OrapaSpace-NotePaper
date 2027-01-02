@@ -6,6 +6,8 @@ I am making my self-made Orapa Space Note Paper assets available here on a non-p
 
 The sheet is available in 18 languages, each as a print-ready PDF, an editable DOCX and a PNG preview.
 
+> If you have any questions, please ask via an [Issue](https://github.com/TAOQILA/OrapaSpace-NotePaper/issues).
+
 ## Downloads
 
 Click the language you need. Each row provides the same sheet as a PNG image, a print-ready PDF and an editable DOCX.

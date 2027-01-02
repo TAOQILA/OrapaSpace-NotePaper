@@ -6,6 +6,8 @@
 
 這份記錄紙提供 18 種語言版本，每種語言皆包含可直接列印的 PDF、可編輯的 DOCX 與 PNG 預覽圖。
 
+> 如有問題請在 [Issue](https://github.com/TAOQILA/OrapaSpace-NotePaper/issues) 中詢問。
+
 ## 下載
 
 點選您需要的語言。每一列都提供同一份記錄紙的 PNG 圖片、可直接列印的 PDF 與可編輯的 DOCX。

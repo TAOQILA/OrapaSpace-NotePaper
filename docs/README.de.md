@@ -6,6 +6,8 @@ Ich stelle meine selbst erstellten Orapa-Space-Notizblätter hier auf nicht-komm
 
 Das Blatt ist in 18 Sprachen erhältlich, jeweils mit druckfertigem PDF, bearbeitbarer DOCX und PNG-Vorschau.
 
+> Bei Fragen stelle bitte ein [Issue](https://github.com/TAOQILA/OrapaSpace-NotePaper/issues).
+
 ## Downloads
 
 Klicken Sie auf die gewünschte Sprache. Jede Zeile bietet dasselbe Blatt als PNG-Bild, druckfertige PDF und bearbeitbare DOCX.

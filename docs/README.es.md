@@ -6,6 +6,8 @@ Pongo aquí mis propios materiales de la hoja de notas de Orapa Space a disposic
 
 La hoja está disponible en 18 idiomas, y en cada uno se incluye un PDF listo para imprimir, un DOCX editable y una vista previa en PNG.
 
+> Si tienes alguna pregunta, pregúntala en un [Issue](https://github.com/TAOQILA/OrapaSpace-NotePaper/issues).
+
 ## Descargas
 
 Haz clic en el idioma que necesites. Cada fila ofrece la misma hoja como imagen PNG, PDF listo para imprimir y DOCX editable.

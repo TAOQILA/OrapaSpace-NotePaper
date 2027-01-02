@@ -6,6 +6,8 @@
 
 記録用紙は 18 言語に対応しており、各言語で印刷用 PDF、編集可能な DOCX、PNG プレビューの 3 形式をご用意しています。
 
+> ご質問がある場合は、[Issue](https://github.com/TAOQILA/OrapaSpace-NotePaper/issues) でお尋ねください。
+
 ## ダウンロード
 
 ご希望の言語をクリックしてください。各行に、同じ記録用紙の PNG 画像、印刷用 PDF、編集可能な DOCX があります。

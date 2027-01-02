@@ -6,6 +6,8 @@
 
 기록지는 18개 언어로 제공되며, 각 언어마다 인쇄용 PDF, 편집 가능한 DOCX, PNG 미리보기가 있습니다.
 
+> 질문이 있으면 [Issue](https://github.com/TAOQILA/OrapaSpace-NotePaper/issues)에서 문의해 주세요.
+
 ## 다운로드
 
 필요한 언어를 클릭하세요. 각 행에서 같은 기록지를 PNG 이미지, 인쇄용 PDF, 편집 가능한 DOCX로 제공합니다.

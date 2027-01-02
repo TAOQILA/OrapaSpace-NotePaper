@@ -6,6 +6,8 @@
 
 记录纸共提供 18 种语言版本，每种都包含可直接打印的 PDF、可编辑的 DOCX 和 PNG 预览图。
 
+> 如有问题请在[Issue](https://github.com/TAOQILA/OrapaSpace-NotePaper/issues)中询问。
+
 ## 下载
 
 点击所需语言。每一行都提供同一款记录纸的 PNG 图片、可直接打印的 PDF 和可编辑的 DOCX。
